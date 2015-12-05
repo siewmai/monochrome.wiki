@@ -21,4 +21,4 @@ Open the pod file with your favourite text editor, add 'FBSDKCoreKit', 'FBSDKLog
 `end`
 
 
-Close your xcode working project and run pod install in terminal
+Close your xcode working project and run `pod install` in terminal
