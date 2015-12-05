@@ -22,3 +22,8 @@ Open the pod file with your favourite text editor, add 'FBSDKCoreKit', 'FBSDKLog
 
 
 Close your xcode working project and run `pod install` in terminal
+
+### 2. Create Facebook App and configure setting for IOS
+Once your facebook app is created, on your App Dashboard, select Setings/Basic, Add Platform for IOS and make following changes
+* Provide your Bundle Identifier in the Bundle ID field
+* Enable Single Sign On and click Save
