@@ -1,2 +1,3 @@
 ### Create App Icon
-### Import Facebook SDK
+### Create Facebook App
+### Create Firebase App
