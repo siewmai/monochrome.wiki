@@ -11,9 +11,13 @@ Open the pod file with your favourite text editor, add 'FBSDKCoreKit', 'FBSDKLog
 `use_frameworks!`
 
 `target 'monochrome' do`
+
 `pod 'FBSDKCoreKit'`
+
 `pod 'FBSDKLoginKit'`
+
 `pod 'FBSDKShareKit'`
+
 `end`
 
 
