@@ -1,4 +1,4 @@
-### 1. Download the SDK via Pod
+### 1. Download the SDK via CocoaPods
 If your are new to CocoaPods, visit their [getting started documentation](https://guides.cocoapods.org/using/getting-started.html)
 
 In terminal and working project directory, type `pod init` to generate pod file
